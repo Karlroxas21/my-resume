@@ -49,7 +49,7 @@ cv:
     projects:
       - name: '[Personal Website](https://karlroxas.is-a.dev/)'
         summary: A digital portfolio and knowledge base to showcase technical projects, technical writing, and professional services.
-      - name: '[RainyDays](https://github.com/)'
+      - name: '[RainyDays](https://github.com/Karlroxas21/rainy-days)'
         date: '2025'
         summary: A family emergency fund system for countries where hospital bills arrive before help does.
         highlights:

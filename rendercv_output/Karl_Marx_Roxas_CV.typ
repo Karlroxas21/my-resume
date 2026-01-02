@@ -170,7 +170,7 @@ Full Stack Software Engineer with 1 year of experience in Angular, React, and ba
 
 #regular-entry(
   [
-    #strong[#link("https://github.com/")[RainyDays]]
+    #strong[#link("https://github.com/Karlroxas21/rainy-days")[RainyDays]]
 
   ],
   [
