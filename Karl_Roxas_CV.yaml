@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.6/schema.json
 cv:
   name: Karl Marx Roxas
-  headline: Software Engineer
+  headline: Full-Stack Software Engineer
   location: Taguig, Philippines
   email: karlm.roxas@gmail.com
-  phone: +63 9239703709
+  phone: +63 923 9703 709
   website: https://karlroxas.is-a.dev
   social_networks:
     - network: LinkedIn
@@ -13,8 +13,33 @@ cv:
       username: Karlroxas21
   sections:
     Summary:
-      - Full Stack Software Engineer with 1 year of experience in Angular, React, and backend development
-    education:
+      - 'Full Stack Software Engineer with 2 years of experience modernizing legacy systems and sustaining mission-critical enterprise applications at 99% uptime. Skilled in forensic debugging — tracing complex data flows and delivering long-term architectural solutions over quick patches. Works across the stack: Angular, React, and Next.js frontends; .NET 10/C#, Spring Boot, and Express.js services in TypeScript and Java; deployed on Azure (App Services, Service Bus, Blob Storage) and AWS (Docker, Kubernetes). Applies Hexagonal and Clean Architecture principles, with a strong interest in web privacy and data governance.'
+    Experience:
+      - company: ME-ICT
+        position: Software Developer
+        date:
+        start_date: 2026-06
+        end_date: present
+        location: Hybrid
+        highlights:
+          - Re-architecting a legacy .NET stored-procedure monolith into cloud-native microservices on Azure, applying Hexagonal Architecture and EF Core to establish clean domain boundaries and testability.
+          - Building enterprise backend services in .NET 10 and C#, deploying to Azure App Services with Service Bus for asynchronous messaging and Blob Storage for object storage.
+
+      - company: Amihan Global Strategies
+        position: Associate Application Support Engineer & Software Engineer
+        date:
+        start_date: 2024-10
+        end_date: 2026-05
+        location: Remote
+        summary:
+        highlights:
+          - Led the full-lifecycle migration of BDO Internal System from Angular 7 to Angular 18, modernizing the legacy codebase to use the Ivy Engine and reducing estimated page load times by ~30%.
+          - Performed forensic debugging on legacy codebases — tracing data flow through complex systems, investigating code history, and recommending long-term architectural fixes over quick patches for enterprise clients (BDO, SMDC).
+          - Operated cloud-native infrastructure on AWS using Docker and Kubernetes for containerized enterprise workloads; enforced Clean Architecture through code reviews across the team.
+          - Built and shipped responsive frontend components and robust backend services for internal ventures (Bahai Deals, Chemlink) using Next.js, Express.js, and TypeScript, contributing to platforms generating over $12M in gross revenue.
+          - Took full ownership of L3 support tickets and QA tasks, maintaining 99% system uptime while independently researching unknowns and proposing solutions before escalating.
+          - Used Spring Boot, Express.js, React, React Native, Angular, Docker, Kubernetes, GitHub, Go, Java, TypeScript, and HTML.
+    Education:
       - institution: National University
         area: Information Technology
         start_date: 2020-08
@@ -22,40 +47,32 @@ cv:
         location: Manila, Philippines
         summary:
         highlights:
-          - 'Capstone: Ecotopia A Parallax Enabled Website for Climate Change Awareness with Interactive Mini Arcade Game'
-          - 'GWA `3.41`, Cum Laude'
-    experience:
-      - company: Amihan Global Strategies
-        position: Associate Application Support Engineer & Software Engineer
-        date:
-        start_date: 2024-10
-        end_date: present
-        location: Remote
-        summary:
-        highlights:
-          - Led the full-lifecycle migration of BDO Internal System from Angular 7 to Angular 18, modernizing the legacy codebase to use the Ivy Engine and reducing estimated page load times by ~30%.
-          - Assigned as Software Engineer for internal ventures (Bahai Deals), and Chemlink (talent network powered by AI) using Next.js, ExpressJS, and Typescript.
-          - Exposed to AWS Environment and conducted code revies to enforce Clean Architecture standards and practices.
-          - Provided L3 full-stack support for enterprise clients like BDO, and SMDC. Diagnosing complex code-level issues. Consistently meeting a 48-hour SLA for critical bug fixes and feature enhancements.
-    skills:
+          - 'Capstone: Ecotopia — A Parallax-Enabled Website for Climate Change Awareness with Interactive Mini Arcade Game'
+          - 'GWA `3.49`, Cum Laude'
+    Skills:
       - label: Frontend
-        details: '`Angular`, `React`, `React Native`, `Expo`, `Nextjs`, `HTML`, `CSS`'
+        details: '`Angular`, `React`, `React Native`, `Expo`, `Next.js`, `HTML`, `CSS`'
       - label: Backend
-        details: '`Spring Boot`, `Expressjs`, `Typescript`, `Java`'
+        details: '`Spring Boot`, `.NET 10`, `Express.js`, `TypeScript`, `Java`, `Go`'
       - label: Tools & Platforms
-        details: '`Docker`, `Kubernetes`, `AWS`, `Git`, `Postman`, `Linux`, `Figma`'
+        details: '`Docker`, `Kubernetes`, `Azure`, `AWS`, `Git`, `Postman`, `Linux`, `Figma`'
       - label: AI
-        details: '`Prompt Engineer`, `GenAI`'
-    projects:
-      - name: '[Personal Website](https://karlroxas.is-a.dev/)'
-        summary: A digital portfolio and knowledge base to showcase technical projects, technical writing, and professional services.
+        details: '`Prompt Engineering`, `RAG`, `LLMs`, `GenAI`'
+      - label: Databases
+        details: '`SQL Server Management Studio`, `Redis`, `SQL`, `NoSQL`, `Neo4j`'
+    Projects:
+      - name: '[PostWall](https://karlroxas.is-a.dev/#/postwall)'
+        summary: A minimal, native sticky-notes app for Mac, Windows and Linux. Paper-warm colors that are easy on the eyes, a quiet WYSIWYG editor, and a wall that finally feels like yours.
       - name: '[RainyDays](https://github.com/Karlroxas21/rainy-days)'
         date: '2025'
         summary: A family emergency fund system for countries where hospital bills arrive before help does.
         highlights:
           - Enforces transparency, contribution limits, and abuse prevention
           - Works without holding or pooling money
-    publications:
+      - name: '[Personal Website](https://karlroxas.is-a.dev/)'
+        summary: A digital portfolio and knowledge base to showcase technical projects, technical writing, and professional services.
+      
+    Publications:
       - title: 'Ecotopia: A Parallax Enabled Website for Climate Change Awareness with Interactive Mini Arcade Game'
         authors:
           - '*Karl Marx Roxas*'
@@ -65,9 +82,19 @@ cv:
         summary: 'This study presents a website focused on raising awareness about climate change'
         doi: 10.1109/HNICEM60674.2023.10589019
         journal: HNICEM
-    certifications:
+    Certifications:
+      - name: AI for Research and Insights
+        date: Jun 2026
+      - name: AI for Brainstorming and Planning
+        date: Jun 2026
+      - name: AI Fundamentals
+        date: Jun 2026
+      - name: Foundational C# with Microsoft
+        date: Apr 2026
+      - name: AWS Cloud Practitioner Essentials
+        date: Mar 2026
       - name: freeCodeCamp Backend Development and APIs
-        date: 2024
+        date: Mar 2024
 design:
   theme: engineeringresumes
   page:

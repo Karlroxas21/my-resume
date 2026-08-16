@@ -1,12 +1,14 @@
 // Import the rendercv function and all the refactored components
-#import "@preview/rendercv:0.1.0": *
+#import "@preview/rendercv:0.3.0": *
 
 // Apply the rendercv template with custom configuration
 #show: rendercv.with(
   name: "Karl Marx Roxas",
+  title: "Karl Marx Roxas - CV",
   footer: context { [#emph[Karl Marx Roxas -- #str(here().page())\/#str(counter(page).final().first())]] },
   top-note: [ #emph[Last updated in Jan 2026] ],
   locale-catalog-language: "en",
+  text-direction: ltr,
   page-size: "a4",
   page-top-margin: 0.7in,
   page-bottom-margin: 0.7in,
@@ -67,6 +69,7 @@
   entries-space-between-columns: 0.1cm,
   entries-allow-page-break: false,
   entries-short-second-row: false,
+  entries-degree-width: 1cm,
   entries-summary-space-left: 0cm,
   entries-summary-space-above: 0.08cm,
   entries-highlights-bullet:  text(13pt, [•], baseline: -0.6pt) ,
@@ -85,7 +88,7 @@
 
 = Karl Marx Roxas
 
-  #headline([Software Engineer])
+  #headline([Fullstack Software Engineer])
 
 #connections(
   [Taguig, Philippines],
@@ -99,28 +102,26 @@
 
 == Summary
 
-Full Stack Software Engineer with 1 year of experience in Angular, React, and backend development
+Full Stack Software Engineer with 2 years of experience modernizing legacy systems and sustaining mission-critical enterprise applications at 99\% uptime. Skilled in forensic debugging — tracing complex data flows and delivering long-term architectural solutions over quick patches. Works across the stack: Angular, React, and Next.js frontends; .NET 10\/C\#, Spring Boot, and Express.js services in TypeScript and Java; deployed on Azure (App Services, Service Bus, Blob Storage) and AWS (Docker, Kubernetes). Applies Hexagonal and Clean Architecture principles, with a strong interest in web privacy and data governance.
 
-== Education
+== Experience
 
-#education-entry(
+#regular-entry(
   [
-    #strong[National University],  in Information Technology -- Manila, Philippines
+    #strong[Software Developer], ME-ICT -- Hybrid
 
   ],
   [
-    Aug 2020 – June 2024
+    June 2026 – present
 
   ],
   main-column-second-row: [
-    - Capstone: Ecotopia A Parallax Enabled Website for Climate Change Awareness with Interactive Mini Arcade Game
+    - Re-architecting a legacy .NET stored-procedure monolith into cloud-native microservices on Azure, applying Hexagonal Architecture and EF Core to establish clean domain boundaries and testability.
 
-    - GWA `3.41`, Cum Laude
+    - Building enterprise backend services in .NET 10 and C\#, deploying to Azure App Services with Service Bus for asynchronous messaging and Blob Storage for object storage.
 
   ],
 )
-
-== Experience
 
 #regular-entry(
   [
@@ -128,42 +129,67 @@ Full Stack Software Engineer with 1 year of experience in Angular, React, and ba
 
   ],
   [
-    Oct 2024 – present
+    Oct 2024 – May 2026
 
   ],
   main-column-second-row: [
     - Led the full-lifecycle migration of BDO Internal System from Angular 7 to Angular 18, modernizing the legacy codebase to use the Ivy Engine and reducing estimated page load times by \~30\%.
 
-    - Assigned as Software Engineer for internal ventures (Bahai Deals), and Chemlink (talent network powered by AI) using Next.js, ExpressJS, and Typescript.
+    - Performed forensic debugging on legacy codebases — tracing data flow through complex systems, investigating code history, and recommending long-term architectural fixes over quick patches for enterprise clients (BDO, SMDC).
 
-    - Exposed to AWS Environment and conducted code revies to enforce Clean Architecture standards and practices.
+    - Operated cloud-native infrastructure on AWS using Docker and Kubernetes for containerized enterprise workloads; enforced Clean Architecture through code reviews across the team.
 
-    - Provided L3 full-stack support for enterprise clients like BDO, and SMDC. Diagnosing complex code-level issues. Consistently meeting a 48-hour SLA for critical bug fixes and feature enhancements.
+    - Built and shipped responsive frontend components and robust backend services for internal ventures (Bahai Deals, Chemlink) using Next.js, Express.js, and TypeScript, contributing to platforms generating over \$12M in gross revenue.
+
+    - Took full ownership of L3 support tickets and QA tasks, maintaining 99\% system uptime while independently researching unknowns and proposing solutions before escalating.
+
+    - Used Spring Boot, Express.js, React, React Native, Angular, Docker, Kubernetes, GitHub, Go, Java, TypeScript, and HTML.
+
+  ],
+)
+
+== Education
+
+#education-entry(
+  [
+    #strong[National University], Information Technology -- Manila, Philippines
+
+  ],
+  [
+    Aug 2020 – June 2024
+
+  ],
+  main-column-second-row: [
+    - Capstone: Ecotopia — A Parallax-Enabled Website for Climate Change Awareness with Interactive Mini Arcade Game
+
+    - GWA `3.49`, Cum Laude
 
   ],
 )
 
 == Skills
 
-#strong[Frontend:] `Angular`, `React`, `React Native`, `Expo`, `Nextjs`, `HTML`, `CSS`
+#strong[Frontend:] `Angular`, `React`, `React Native`, `Expo`, `Next.js`, `HTML`, `CSS`
 
-#strong[Backend:] `Spring Boot`, `Expressjs`, `Typescript`, `Java`
+#strong[Backend:] `Spring Boot`, `.NET 10`, `Express.js`, `TypeScript`, `Java`, `Go`
 
-#strong[Tools & Platforms:] `Docker`, `Kubernetes`, `AWS`, `Git`, `Postman`, `Linux`, `Figma`
+#strong[Tools & Platforms:] `Docker`, `Kubernetes`, `Azure`, `AWS`, `Git`, `Postman`, `Linux`, `Figma`
 
-#strong[AI:] `Prompt Engineer`, `GenAI`
+#strong[AI:] `Prompt Engineering`, `RAG`, `LLMs`, `GenAI`
+
+#strong[Databases:] `SQL Server Management Studio`, `Redis`, `SQL`, `NoSQL`, `Neo4j`
 
 == Projects
 
   #regular-entry(
   [
-    #strong[#link("https://karlroxas.is-a.dev/")[Personal Website]]
+    #strong[#link("https://karlroxas.is-a.dev/#/postwall")[PostWall]]
 
   ],
   [
   ],
   main-column-second-row: [
-    #summary[A digital portfolio and knowledge base to showcase technical projects, technical writing, and professional services.]
+    #summary[A minimal, native sticky-notes app for Mac, Windows and Linux. Paper-warm colors that are easy on the eyes, a quiet WYSIWYG editor, and a wall that finally feels like yours.]
 
   ],
 )
@@ -183,6 +209,19 @@ Full Stack Software Engineer with 1 year of experience in Angular, React, and ba
     - Enforces transparency, contribution limits, and abuse prevention
 
     - Works without holding or pooling money
+
+  ],
+)
+
+  #regular-entry(
+  [
+    #strong[#link("https://karlroxas.is-a.dev/")[Personal Website]]
+
+  ],
+  [
+  ],
+  main-column-second-row: [
+    #summary[A digital portfolio and knowledge base to showcase technical projects, technical writing, and professional services.]
 
   ],
 )
@@ -210,11 +249,76 @@ Full Stack Software Engineer with 1 year of experience in Angular, React, and ba
 
 #regular-entry(
   [
+    #strong[AI for Research and Insights]
+
+  ],
+  [
+    Jun 2026
+
+  ],
+  main-column-second-row: [
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[AI for Brainstorming and Planning]
+
+  ],
+  [
+    Jun 2026
+
+  ],
+  main-column-second-row: [
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[AI Fundamentals]
+
+  ],
+  [
+    Jun 2026
+
+  ],
+  main-column-second-row: [
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Foundational C\# with Microsoft]
+
+  ],
+  [
+    Apr 2026
+
+  ],
+  main-column-second-row: [
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[AWS Cloud Practitioner Essentials]
+
+  ],
+  [
+    Mar 2026
+
+  ],
+  main-column-second-row: [
+  ],
+)
+
+#regular-entry(
+  [
     #strong[freeCodeCamp Backend Development and APIs]
 
   ],
   [
-    2024
+    Mar 2024
 
   ],
   main-column-second-row: [
