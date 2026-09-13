@@ -9,7 +9,7 @@
 
 
 # Summary
-Full Stack Software Engineer with 2 years of experience modernizing legacy systems and sustaining mission-critical enterprise applications at 99% uptime. Skilled in forensic debugging — tracing complex data flows and delivering long-term architectural solutions over quick patches. Works across the stack: Angular, React, and Next.js frontends; .NET 10/C#, Spring Boot, and Express.js services in TypeScript and Java; deployed on Azure (App Services, Service Bus, Blob Storage) and AWS (Docker, Kubernetes). Applies Hexagonal and Clean Architecture principles, with a strong interest in web privacy and data governance.
+Full Stack Software Engineer with 2 years of experience modernizing legacy systems and sustaining mission-critical banking and enterprise applications at 99% uptime. Builds RESTful web applications and application services on Node.js (Express.js, TypeScript), .NET 10/C#, and Spring Boot over the HTTP stack, backed by relational databases and ANSI-compliant SQL. Frontend in React, Angular, and Next.js with HTML, CSS, and JSON. Deployed on Azure and AWS. Applies SOLID principles, object-oriented design patterns, and Hexagonal/Clean Architecture, backed by forensic debugging — tracing complex data flows and delivering long-term architectural fixes over quick patches.
 
 # Experience
 ## **Software Developer**, ME-ICT -- Hybrid
@@ -26,7 +26,7 @@ June 2026 – present
 
 Oct 2024 – May 2026
 
-- Led the full-lifecycle migration of BDO Internal System from Angular 7 to Angular 18, modernizing the legacy codebase to use the Ivy Engine and reducing estimated page load times by ~30%.
+- Led the full-lifecycle migration of the BDO (the Philippines' largest bank) internal system from Angular 7 to Angular 18, modernizing the legacy codebase to use the Ivy Engine and reducing estimated page load times by ~30%.
 
 - Performed forensic debugging on legacy codebases — tracing data flow through complex systems, investigating code history, and recommending long-term architectural fixes over quick patches for enterprise clients (BDO, SMDC).
 
@@ -34,7 +34,7 @@ Oct 2024 – May 2026
 
 - Built and shipped responsive frontend components and robust backend services for internal ventures (Bahai Deals, Chemlink) using Next.js, Express.js, and TypeScript, contributing to platforms generating over $12M in gross revenue.
 
-- Took full ownership of L3 support tickets and QA tasks, maintaining 99% system uptime while independently researching unknowns and proposing solutions before escalating.
+- Took full ownership of L3 support tickets and QA tasks within SDLC and ITSM change management processes, maintaining 99% system uptime while independently researching unknowns and proposing solutions before escalating.
 
 - Used Spring Boot, Express.js, React, React Native, Angular, Docker, Kubernetes, GitHub, Go, Java, TypeScript, and HTML.
 
@@ -51,15 +51,17 @@ Aug 2020 – June 2024
 
 
 # Skills
-**Frontend:** `Angular`, `React`, `React Native`, `Expo`, `Next.js`, `HTML`, `CSS`
+**Frontend:** `React`, `Angular`, `Next.js`, `React Native`, `Expo`, `HTML`, `CSS`, `JSON`
 
-**Backend:** `Spring Boot`, `.NET 10`, `Express.js`, `TypeScript`, `Java`, `Go`
+**Backend:** `Node.js`, `Express.js`, `.NET 10`, `C#`, `Spring Boot`, `TypeScript`, `Java`, `Go`, `REST APIs`, `HTTP`
 
-**Tools & Platforms:** `Docker`, `Kubernetes`, `Azure`, `AWS`, `Git`, `Postman`, `Linux`, `Figma`
+**Databases:** `Relational Databases`, `SQL`, `T-SQL`, `SQL Server Management Studio`, `Stored Procedures`, `EF Core`, `Redis`, `NoSQL`, `Neo4j`
+
+**Practices:** `SOLID`, `OOP`, `Design Patterns`, `Clean Architecture`, `Hexagonal Architecture`, `SDLC`, `ITSM Change Management`, `Agile`, `Code Review`, `Technical Documentation`
+
+**Tools & Platforms:** `Azure`, `AWS`, `Git`, `Jira`, `Confluence`, `Docker`, `Kubernetes`, `Postman`, `Linux`, `Figma`
 
 **AI:** `Prompt Engineering`, `RAG`, `LLMs`, `GenAI`
-
-**Databases:** `SQL Server Management Studio`, `Redis`, `SQL`, `NoSQL`, `Neo4j`
 
 # Projects
 ## **[PostWall](https://karlroxas.is-a.dev/#/postwall)**

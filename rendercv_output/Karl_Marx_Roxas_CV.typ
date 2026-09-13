@@ -6,7 +6,7 @@
   name: "Karl Marx Roxas",
   title: "Karl Marx Roxas - CV",
   footer: context { [#emph[Karl Marx Roxas -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in Jan 2026] ],
+  top-note: [ #emph[Last updated in Sept 2026] ],
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "a4",
@@ -15,7 +15,7 @@
   page-left-margin: 0.7in,
   page-right-margin: 0.7in,
   page-show-footer: true,
-  page-show-top-note: true,
+  page-show-top-note: false,
   colors-body: rgb(0, 0, 0),
   colors-name: rgb(0, 0, 0),
   colors-headline: rgb(0, 0, 0),
@@ -80,15 +80,15 @@
   entries-highlights-space-between-bullet-and-text: 0.3em,
   date: datetime(
     year: 2026,
-    month: 1,
-    day: 2,
+    month: 9,
+    day: 11,
   ),
 )
 
 
 = Karl Marx Roxas
 
-  #headline([Fullstack Software Engineer])
+  #headline([Full-Stack Software Engineer | Node.js · React · .NET · Azure])
 
 #connections(
   [Taguig, Philippines],
@@ -102,7 +102,7 @@
 
 == Summary
 
-Full Stack Software Engineer with 2 years of experience modernizing legacy systems and sustaining mission-critical enterprise applications at 99\% uptime. Skilled in forensic debugging — tracing complex data flows and delivering long-term architectural solutions over quick patches. Works across the stack: Angular, React, and Next.js frontends; .NET 10\/C\#, Spring Boot, and Express.js services in TypeScript and Java; deployed on Azure (App Services, Service Bus, Blob Storage) and AWS (Docker, Kubernetes). Applies Hexagonal and Clean Architecture principles, with a strong interest in web privacy and data governance.
+Full Stack Software Engineer with 2 years of experience modernizing legacy systems and sustaining mission-critical banking and enterprise applications at 99\% uptime. Builds RESTful web applications and application services on Node.js (Express.js, TypeScript), .NET 10\/C\#, and Spring Boot over the HTTP stack, backed by relational databases and ANSI-compliant SQL. Frontend in React, Angular, and Next.js with HTML, CSS, and JSON. Deployed on Azure and AWS. Applies SOLID principles, object-oriented design patterns, and Hexagonal\/Clean Architecture, backed by forensic debugging — tracing complex data flows and delivering long-term architectural fixes over quick patches.
 
 == Experience
 
@@ -133,7 +133,7 @@ Full Stack Software Engineer with 2 years of experience modernizing legacy syste
 
   ],
   main-column-second-row: [
-    - Led the full-lifecycle migration of BDO Internal System from Angular 7 to Angular 18, modernizing the legacy codebase to use the Ivy Engine and reducing estimated page load times by \~30\%.
+    - Led the full-lifecycle migration of the BDO (the Philippines' largest bank) internal system from Angular 7 to Angular 18, modernizing the legacy codebase to use the Ivy Engine and reducing estimated page load times by \~30\%.
 
     - Performed forensic debugging on legacy codebases — tracing data flow through complex systems, investigating code history, and recommending long-term architectural fixes over quick patches for enterprise clients (BDO, SMDC).
 
@@ -141,7 +141,7 @@ Full Stack Software Engineer with 2 years of experience modernizing legacy syste
 
     - Built and shipped responsive frontend components and robust backend services for internal ventures (Bahai Deals, Chemlink) using Next.js, Express.js, and TypeScript, contributing to platforms generating over \$12M in gross revenue.
 
-    - Took full ownership of L3 support tickets and QA tasks, maintaining 99\% system uptime while independently researching unknowns and proposing solutions before escalating.
+    - Took full ownership of L3 support tickets and QA tasks within SDLC and ITSM change management processes, maintaining 99\% system uptime while independently researching unknowns and proposing solutions before escalating.
 
     - Used Spring Boot, Express.js, React, React Native, Angular, Docker, Kubernetes, GitHub, Go, Java, TypeScript, and HTML.
 
@@ -169,15 +169,17 @@ Full Stack Software Engineer with 2 years of experience modernizing legacy syste
 
 == Skills
 
-#strong[Frontend:] `Angular`, `React`, `React Native`, `Expo`, `Next.js`, `HTML`, `CSS`
+#strong[Frontend:] `React`, `Angular`, `Next.js`, `React Native`, `Expo`, `HTML`, `CSS`, `JSON`
 
-#strong[Backend:] `Spring Boot`, `.NET 10`, `Express.js`, `TypeScript`, `Java`, `Go`
+#strong[Backend:] `Node.js`, `Express.js`, `.NET 10`, `C#`, `Spring Boot`, `TypeScript`, `Java`, `Go`, `REST APIs`, `HTTP`
 
-#strong[Tools & Platforms:] `Docker`, `Kubernetes`, `Azure`, `AWS`, `Git`, `Postman`, `Linux`, `Figma`
+#strong[Databases:] `Relational Databases`, `SQL`, `T-SQL`, `SQL Server Management Studio`, `Stored Procedures`, `EF Core`, `Redis`, `NoSQL`, `Neo4j`
+
+#strong[Practices:] `SOLID`, `OOP`, `Design Patterns`, `Clean Architecture`, `Hexagonal Architecture`, `SDLC`, `ITSM Change Management`, `Agile`, `Code Review`, `Technical Documentation`
+
+#strong[Tools & Platforms:] `Azure`, `AWS`, `Git`, `Jira`, `Confluence`, `Docker`, `Kubernetes`, `Postman`, `Linux`, `Figma`
 
 #strong[AI:] `Prompt Engineering`, `RAG`, `LLMs`, `GenAI`
-
-#strong[Databases:] `SQL Server Management Studio`, `Redis`, `SQL`, `NoSQL`, `Neo4j`
 
 == Projects
 
