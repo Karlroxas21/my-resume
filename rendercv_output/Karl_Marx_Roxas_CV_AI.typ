@@ -160,7 +160,7 @@ Full Stack Software Engineer with 2 years of experience shipping features end-to
 
 #strong[Backend:] `Node.js`, `Express.js`, `TypeScript`, `.NET 10`, `C#`, `Spring Boot`, `REST APIs`
 
-#strong[Databases:] `Schema Design`,`SQL(Postgres, SSMS)`, `Redis`, `NoSQL`, `Neo4j`
+#strong[Databases:] `Schema Design`,`SQL(Postgres, MSSQL)`, `Redis`, `NoSQL`, `Neo4j`
 
 #strong[Cloud & DevOps:] `Azure`, `AWS`, `Docker`, `Kubernetes`, `GitHub Actions`, `CI/CD`, `Git`
 

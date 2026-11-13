@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.6/schema.json
 cv:
   name: Karl Marx Roxas
-  headline: Full-Stack Software Engineer | Node.js · React · .NET · Azure
+  headline: Senior Software Engineer | C# · ASP.NET Core Web API · Microservices · Azure
   location: Taguig, Philippines
   email: karlm.roxas@gmail.com
   phone: +63 923 9703 709
@@ -13,7 +13,7 @@ cv:
       username: Karlroxas21
   sections:
     Summary:
-      - 'Full Stack Software Engineer with 2 years of experience modernizing legacy systems and sustaining mission-critical banking and enterprise applications at 99% uptime. Builds RESTful web applications and application services on Node.js (Express.js, TypeScript), .NET 10/C#, and Spring Boot over the HTTP stack, backed by relational databases and ANSI-compliant SQL. Frontend in React, Angular, and Next.js with HTML, CSS, and JSON. Deployed on Azure and AWS. Applies SOLID principles, object-oriented design patterns, and Hexagonal/Clean Architecture, backed by forensic debugging — tracing complex data flows and delivering long-term architectural fixes over quick patches.'
+      - 'Software Engineer focused on C#, ASP.NET Core Web API, and microservices, currently re-architecting a legacy .NET stored-procedure monolith into cloud-native microservices on Azure. Led the full-lifecycle Angular 7 to 18 migration for BDO, the largest bank in the Philippines, and owned L3 support for mission-critical banking and enterprise systems at 99% uptime. Hands-on in .NET 10/C#, EF Core, T-SQL, and TypeScript; applies SOLID, design patterns, and Hexagonal/Clean Architecture, and enforces Clean Architecture through team-wide code reviews. Analytical problem-solver who traces complex data flows through legacy code and delivers long-term architectural fixes over quick patches. As a client-facing technical contact and PRD author, turns technical findings into clear recommendations for business stakeholders.'
     Experience:
       - company: ME-ICT
         position: Software Developer
@@ -41,7 +41,7 @@ cv:
           - Used Spring Boot, Express.js, React, React Native, Angular, Docker, Kubernetes, GitHub, Go, Java, TypeScript, and HTML.
     Education:
       - institution: National University
-        area: Information Technology
+        area: Bachelor of Science in Information Technology
         start_date: 2020-08
         end_date: 2024-06
         location: Manila, Philippines
@@ -50,18 +50,18 @@ cv:
           - 'Capstone: Ecotopia — A Parallax-Enabled Website for Climate Change Awareness with Interactive Mini Arcade Game'
           - 'GWA `3.49`, Cum Laude'
     Skills:
-      - label: Frontend
-        details: '`React`, `Angular`, `Next.js`, `React Native`, `Expo`, `HTML`, `CSS`, `JSON`'
       - label: Backend
-        details: '`Node.js`, `Express.js`, `.NET 10`, `C#`, `Spring Boot`, `TypeScript`, `Java`, `Go`, `REST APIs`, `HTTP`'
+        details: '`C#`, `.NET 10`, `ASP.NET Core Web API`, `EF Core`, `Microservices`, `REST APIs`, `Spring Boot`, `TypeScript`, `Java`'
+      - label: Frontend
+        details: '`React`, `Next.js`, `React Native`, `Expo`'
       - label: Databases
-        details: '`Relational Databases`, `SQL`, `T-SQL`, `SQL Server Management Studio`, `Stored Procedures`, `EF Core`, `Redis`, `NoSQL`, `Neo4j`'
+        details: '`SQL`, `T-SQL`, `SQL Server Management Studio`, `Redis`, `NoSQL`, `Neo4j`'
       - label: Practices
-        details: '`SOLID`, `OOP`, `Design Patterns`, `Clean Architecture`, `Hexagonal Architecture`, `SDLC`, `ITSM Change Management`, `Agile`, `Code Review`, `Technical Documentation`'
+        details: '`SOLID`, `OOP`, `Design Patterns`, `Clean Architecture`, `Hexagonal Architecture`, `SDLC`'
       - label: Tools & Platforms
-        details: '`Azure`, `AWS`, `Git`, `Jira`, `Confluence`, `Docker`, `Kubernetes`, `Postman`, `Linux`, `Figma`'
+        details: '`Azure`, `Git`, `Jira`, `Confluence`, `Docker`, `Kubernetes`, `Postman`, `Linux`, `Figma`'
       - label: AI
-        details: '`Prompt Engineering`, `RAG`, `LLMs`, `GenAI`'
+        details: '`Prompt Engineering`, `RAG`, `Context-Driven Development`'
     Projects:
       - name: '[PostWall](https://karlroxas.is-a.dev/#/postwall)'
         summary: A minimal, native sticky-notes app for Mac, Windows and Linux. Paper-warm colors that are easy on the eyes, a quiet WYSIWYG editor, and a wall that finally feels like yours.

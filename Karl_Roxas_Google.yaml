@@ -1,0 +1,282 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.6/schema.json
+cv:
+  name: Karl Marx Roxas
+  headline: Software Engineer | C# · TypeScript · Angular · React · AI Agents
+  location: Taguig, Philippines
+  email: karlm.roxas@gmail.com
+  phone: +63 923 9703 709
+  website: https://karlroxas.is-a.dev
+  social_networks:
+    - network: LinkedIn
+      username: kmroxas
+    - network: GitHub
+      username: Karlroxas21
+  sections:
+    Summary:
+      - 'Software Engineer with 2 years of experience building end-to-end solutions — frontend, REST APIs, databases, and internal dashboards and reports — for banking and enterprise clients, sustaining mission-critical systems at 99% uptime. Automates manual work through scripts for repetitive operational tasks, GitHub Actions CI/CD pipelines, and AI-agent workflows built with Claude Code, MCP, and LangChain. Programs in TypeScript/JavaScript, Java, and C# across Node.js, Express.js, Spring Boot, and .NET, with Angular, and React instrumented with Google Analytics. Integrates third-party REST APIs and deploys on Azure and AWS with Docker and Kubernetes. As a client-facing technical contact and PRD author, translates complex technical findings into clear recommendations for non-technical stakeholders.'
+    Experience:
+      - company: ME-ICT
+        position: Software Developer
+        date:
+        start_date: 2026-06
+        end_date: present
+        location: Hybrid
+        highlights:
+          - Re-architecting a legacy .NET stored-procedure monolith into cloud-native microservices on Azure, applying Hexagonal Architecture and EF Core to establish clean domain boundaries and testability.
+          - Building enterprise backend services in .NET 10 and C#, deploying to Azure App Services with Service Bus for asynchronous messaging and Blob Storage for object storage.
+
+      - company: Amihan Global Strategies
+        position: Associate Application Support Engineer & Software Engineer
+        date:
+        start_date: 2024-10
+        end_date: 2026-05
+        location: Remote
+        summary:
+        highlights:
+          - Built and shipped responsive frontend components and robust backend services for internal ventures (Bahai Deals, Chemlink) using Next.js, Express.js, and TypeScript, contributing to platforms generating over $12M in gross revenue.
+          - Led the full-lifecycle migration of the BDO (the Philippines' largest bank) internal system from Angular 7 to Angular 18, modernizing the legacy codebase to use the Ivy Engine and reducing estimated page load times by ~30%.
+          - Performed forensic debugging on legacy codebases — tracing data flow through complex systems, investigating code history, and recommending long-term architectural fixes over quick patches for enterprise clients (BDO, SMDC).
+          - Operated cloud-native infrastructure on AWS using Docker and Kubernetes for containerized enterprise workloads; enforced Clean Architecture through code reviews across the team.
+          - Took full ownership of L3 support tickets and QA tasks within SDLC and ITSM change management processes, maintaining 99% system uptime while independently researching unknowns and proposing solutions before escalating.
+          - Used Spring Boot, Express.js, React, React Native, Angular, Docker, Kubernetes, GitHub, Go, Java, TypeScript, and HTML.
+    Education:
+      - institution: National University
+        area: Information Technology
+        start_date: 2020-08
+        end_date: 2024-06
+        location: Manila, Philippines
+        summary:
+        highlights:
+          - 'Capstone: Ecotopia — A Parallax-Enabled Website for Climate Change Awareness with Interactive Mini Arcade Game'
+          - 'GWA `3.49`, Cum Laude'
+    Skills:
+      - label: Automation & AI
+        details: '`CI/CD Automation (GitHub Actions)`, `Claude Code`, `Agentic Workflows`, `MCP`, `LangChain`, `LLMs`, `RAG`, `Prompt Engineering`'
+      - label: Languages
+        details: '`TypeScript`, `Java`, `C#`'
+      - label: Frontend & Reporting
+        details: '`Angular`, `React`, `Next.js`, `React Native`, `Material UI`, `Google Analytics`, `HTML`, `CSS`'
+      - label: Backend & Integration
+        details: '`Node.js`, `Express.js`, `Spring Boot`, `.NET 10`, `REST APIs`, `Third-Party APIs`'
+      - label: Databases
+        details: '`SQL`,  `Redis`, `NoSQL`, `Neo4j`'
+      - label: Cloud & DevOps
+        details: '`Azure`, `AWS`, `Docker`, `Kubernetes`, `GitHub Actions`, `Git`, `Linux`, `Postman`'
+      - label: Delivery & Practices
+        details: '`Agile`, `GitHub`, `PRD Authoring`, `Clean Architecture`, `SOLID`'
+    Projects:
+      - name: '[PostWall](https://karlroxas.is-a.dev/#/postwall)'
+        summary: A minimal, native sticky-notes app for Mac, Windows and Linux. Paper-warm colors that are easy on the eyes, a quiet WYSIWYG editor, and a wall that finally feels like yours.
+      - name: '[RainyDays](https://github.com/Karlroxas21/rainy-days)'
+        date: '2025'
+        summary: A family emergency fund system for countries where hospital bills arrive before help does.
+        highlights:
+          - Enforces transparency, contribution limits, and abuse prevention
+          - Works without holding or pooling money
+      - name: '[Personal Website](https://karlroxas.is-a.dev/)'
+        summary: A digital portfolio and knowledge base to showcase technical projects, technical writing, and professional services.
+      
+    Publications:
+      - title: 'Ecotopia: A Parallax Enabled Website for Climate Change Awareness with Interactive Mini Arcade Game'
+        authors:
+          - '*Karl Marx Roxas*'
+          - Vincent Regala
+          - Elaine Maura San Roque
+          - Karina Dela Cruz
+        summary: 'This study presents a website focused on raising awareness about climate change'
+        doi: 10.1109/HNICEM60674.2023.10589019
+        journal: HNICEM
+    Certifications:
+      - name: AI for Research and Insights
+        date: Jun 2026
+      - name: AI for Brainstorming and Planning
+        date: Jun 2026
+      - name: AI Fundamentals
+        date: Jun 2026
+      - name: Foundational C# with Microsoft
+        date: Apr 2026
+      - name: AWS Cloud Practitioner Essentials
+        date: Mar 2026
+      - name: freeCodeCamp Backend Development and APIs
+        date: Mar 2024
+design:
+  theme: engineeringresumes
+  page:
+    size: a4
+    top_margin: 0.7in
+    bottom_margin: 0.7in
+    left_margin: 0.7in
+    right_margin: 0.7in
+    show_footer: false
+    show_top_note: false
+  # colors:
+  #   body: rgb(0, 0, 0)
+  #   name: rgb(0, 79, 144)
+  #   headline: rgb(0, 79, 144)
+  #   connections: rgb(0, 79, 144)
+  #   section_titles: rgb(0, 79, 144)
+  #   links: rgb(0, 79, 144)
+  #   footer: rgb(128, 128, 128)
+  #   top_note: rgb(128, 128, 128)
+  # typography:
+  #   line_spacing: 0.6em
+  #   alignment: justified
+  #   date_and_location_column_alignment: right
+  #   font_family:
+  #     body: Source Sans 3
+  #     name: Source Sans 3
+  #     headline: Source Sans 3
+  #     connections: Source Sans 3
+  #     section_titles: Source Sans 3
+  #   font_size:
+  #     body: 10pt
+  #     name: 30pt
+  #     headline: 10pt
+  #     connections: 10pt
+  #     section_titles: 1.4em
+  #   small_caps:
+  #     name: false
+  #     headline: false
+  #     connections: false
+  #     section_titles: false
+  #   bold:
+  #     name: true
+  #     headline: false
+  #     connections: false
+  #     section_titles: true
+  # links:
+  #   underline: false
+  #   show_external_link_icon: false
+  # header:
+  #   alignment: center
+  #   photo_width: 3.5cm
+  #   photo_position: left
+  #   photo_space_left: 0.4cm
+  #   photo_space_right: 0.4cm
+  #   space_below_name: 0.7cm
+  #   space_below_headline: 0.7cm
+  #   space_below_connections: 0.7cm
+  #   connections:
+  #     phone_number_format: national
+  #     hyperlink: true
+  #     show_icons: true
+  #     display_urls_instead_of_usernames: false
+  #     separator: ''
+  #     space_between_connections: 0.5cm
+  # section_titles:
+  #   type: with_partial_line
+  #   line_thickness: 0.5pt
+  #   space_above: 0.5cm
+  #   space_below: 0.3cm
+  # sections:
+  #   allow_page_break: true
+  #   space_between_regular_entries: 1.2em
+  #   space_between_text_based_entries: 0.3em
+  #   show_time_spans_in:
+  #     - experience
+  # entries:
+  #   date_and_location_width: 4.15cm
+  #   side_space: 0.2cm
+  #   space_between_columns: 0.1cm
+  #   allow_page_break: false
+  #   short_second_row: true
+  #   summary:
+  #     space_above: 0cm
+  #     space_left: 0cm
+  #   highlights:
+  #     bullet: •
+  #     nested_bullet: •
+  #     space_left: 0.15cm
+  #     space_above: 0cm
+  #     space_between_items: 0cm
+  #     space_between_bullet_and_text: 0.5em
+  # templates:
+  #   footer: '*NAME -- PAGE_NUMBER/TOTAL_PAGES*'
+  #   top_note: '*LAST_UPDATED CURRENT_DATE*'
+  #   single_date: MONTH_ABBREVIATION YEAR
+  #   date_range: START_DATE – END_DATE
+  #   time_span: HOW_MANY_YEARS YEARS HOW_MANY_MONTHS MONTHS
+  #   one_line_entry:
+  #     main_column: '**LABEL:** DETAILS'
+  #   education_entry:
+  #     main_column: |-
+  #       **INSTITUTION**, AREA
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     degree_column: '**DEGREE**'
+  #     date_and_location_column: |-
+  #       LOCATION
+  #       DATE
+  #   normal_entry:
+  #     main_column: |-
+  #       **NAME**
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column: |-
+  #       LOCATION
+  #       DATE
+  #   experience_entry:
+  #     main_column: |-
+  #       **COMPANY**, POSITION
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column: |-
+  #       LOCATION
+  #       DATE
+  #   publication_entry:
+  #     main_column: |-
+  #       **TITLE**
+  #       SUMMARY
+  #       AUTHORS
+  #       URL (JOURNAL)
+  #     date_and_location_column: DATE
+locale:
+  language: english
+  # last_updated: Last updated in
+  # month: month
+  # months: months
+  # year: year
+  # years: years
+  # present: present
+  # month_abbreviations:
+  #   - Jan
+  #   - Feb
+  #   - Mar
+  #   - Apr
+  #   - May
+  #   - June
+  #   - July
+  #   - Aug
+  #   - Sept
+  #   - Oct
+  #   - Nov
+  #   - Dec
+  # month_names:
+  #   - January
+  #   - February
+  #   - March
+  #   - April
+  #   - May
+  #   - June
+  #   - July
+  #   - August
+  #   - September
+  #   - October
+  #   - November
+  #   - December
+settings:
+  current_date: '2026-09-24'
+  render_command:
+    design:
+    locale:
+    typst_path: rendercv_output/Karl_Marx_Roxas_CV_Google.typ
+    pdf_path: rendercv_output/Karl_Marx_Roxas_CV_Google.pdf
+    markdown_path: rendercv_output/Karl_Marx_Roxas_CV_Google.md
+    html_path: rendercv_output/Karl_Marx_Roxas_CV_Google.html
+    png_path: rendercv_output/Karl_Marx_Roxas_CV_Google.png
+    dont_generate_markdown: false
+    dont_generate_html: false
+    dont_generate_typst: false
+    dont_generate_pdf: false
+    dont_generate_png: false
+  bold_keywords: []

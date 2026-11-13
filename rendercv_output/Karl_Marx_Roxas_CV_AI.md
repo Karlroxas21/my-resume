@@ -51,7 +51,7 @@ Oct 2024 – May 2026
 
 **Backend:** `Node.js`, `Express.js`, `TypeScript`, `.NET 10`, `C#`, `Spring Boot`, `REST APIs`
 
-**Databases:** `Schema Design`,`SQL(Postgres, SSMS)`, `Redis`, `NoSQL`, `Neo4j`
+**Databases:** `Schema Design`,`SQL(Postgres, MSSQL)`, `Redis`, `NoSQL`, `Neo4j`
 
 **Cloud & DevOps:** `Azure`, `AWS`, `Docker`, `Kubernetes`, `GitHub Actions`, `CI/CD`, `Git`
 

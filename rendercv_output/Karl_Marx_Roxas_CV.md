@@ -9,7 +9,7 @@
 
 
 # Summary
-Full Stack Software Engineer with 2 years of experience modernizing legacy systems and sustaining mission-critical banking and enterprise applications at 99% uptime. Builds RESTful web applications and application services on Node.js (Express.js, TypeScript), .NET 10/C#, and Spring Boot over the HTTP stack, backed by relational databases and ANSI-compliant SQL. Frontend in React, Angular, and Next.js with HTML, CSS, and JSON. Deployed on Azure and AWS. Applies SOLID principles, object-oriented design patterns, and Hexagonal/Clean Architecture, backed by forensic debugging — tracing complex data flows and delivering long-term architectural fixes over quick patches.
+Software Engineer focused on C#, ASP.NET Core Web API, and microservices, currently re-architecting a legacy .NET stored-procedure monolith into cloud-native microservices on Azure. Led the full-lifecycle Angular 7 to 18 migration for BDO, the largest bank in the Philippines, and owned L3 support for mission-critical banking and enterprise systems at 99% uptime. Hands-on in .NET 10/C#, EF Core, T-SQL, and TypeScript; applies SOLID, design patterns, and Hexagonal/Clean Architecture, and enforces Clean Architecture through team-wide code reviews. Analytical problem-solver who traces complex data flows through legacy code and delivers long-term architectural fixes over quick patches. As a client-facing technical contact and PRD author, turns technical findings into clear recommendations for business stakeholders.
 
 # Experience
 ## **Software Developer**, ME-ICT -- Hybrid
@@ -41,7 +41,7 @@ Oct 2024 – May 2026
 
 
 # Education
-## **National University**, Information Technology -- Manila, Philippines
+## **National University**, Bachelor of Science in Information Technology -- Manila, Philippines
 Aug 2020 – June 2024
 
 - Capstone: Ecotopia — A Parallax-Enabled Website for Climate Change Awareness with Interactive Mini Arcade Game
@@ -51,17 +51,17 @@ Aug 2020 – June 2024
 
 
 # Skills
-**Frontend:** `React`, `Angular`, `Next.js`, `React Native`, `Expo`, `HTML`, `CSS`, `JSON`
+**Backend:** `C#`, `.NET 10`, `ASP.NET Core Web API`, `EF Core`, `Microservices`, `REST APIs`, `Spring Boot`, `TypeScript`, `Java`
 
-**Backend:** `Node.js`, `Express.js`, `.NET 10`, `C#`, `Spring Boot`, `TypeScript`, `Java`, `Go`, `REST APIs`, `HTTP`
+**Frontend:** `React`, `Next.js`, `React Native`, `Expo`
 
-**Databases:** `Relational Databases`, `SQL`, `T-SQL`, `SQL Server Management Studio`, `Stored Procedures`, `EF Core`, `Redis`, `NoSQL`, `Neo4j`
+**Databases:** `SQL`, `T-SQL`, `SQL Server Management Studio`, `Redis`, `NoSQL`, `Neo4j`
 
-**Practices:** `SOLID`, `OOP`, `Design Patterns`, `Clean Architecture`, `Hexagonal Architecture`, `SDLC`, `ITSM Change Management`, `Agile`, `Code Review`, `Technical Documentation`
+**Practices:** `SOLID`, `OOP`, `Design Patterns`, `Clean Architecture`, `Hexagonal Architecture`, `SDLC`
 
-**Tools & Platforms:** `Azure`, `AWS`, `Git`, `Jira`, `Confluence`, `Docker`, `Kubernetes`, `Postman`, `Linux`, `Figma`
+**Tools & Platforms:** `Azure`, `Git`, `Jira`, `Confluence`, `Docker`, `Kubernetes`, `Postman`, `Linux`, `Figma`
 
-**AI:** `Prompt Engineering`, `RAG`, `LLMs`, `GenAI`
+**AI:** `Prompt Engineering`, `RAG`, `Context-Driven Development`
 
 # Projects
 ## **[PostWall](https://karlroxas.is-a.dev/#/postwall)**

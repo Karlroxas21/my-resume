@@ -49,7 +49,7 @@ cv:
       - label: Backend
         details: '`Node.js`, `Express.js`, `TypeScript`, `.NET 10`, `C#`, `Spring Boot`, `REST APIs`'
       - label: Databases
-        details: '`Schema Design`,`SQL(Postgres, SSMS)`, `Redis`, `NoSQL`, `Neo4j`'
+        details: '`Schema Design`,`SQL(Postgres, MSSQL)`, `Redis`, `NoSQL`, `Neo4j`'
       - label: Cloud & DevOps
         details: '`Azure`, `AWS`, `Docker`, `Kubernetes`, `GitHub Actions`, `CI/CD`, `Git`'
       - label: Testing & Quality

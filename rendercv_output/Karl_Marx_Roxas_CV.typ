@@ -88,7 +88,7 @@
 
 = Karl Marx Roxas
 
-  #headline([Full-Stack Software Engineer | Node.js · React · .NET · Azure])
+  #headline([Senior Software Engineer | C\# · ASP.NET Core Web API · Microservices · Azure])
 
 #connections(
   [Taguig, Philippines],
@@ -102,7 +102,7 @@
 
 == Summary
 
-Full Stack Software Engineer with 2 years of experience modernizing legacy systems and sustaining mission-critical banking and enterprise applications at 99\% uptime. Builds RESTful web applications and application services on Node.js (Express.js, TypeScript), .NET 10\/C\#, and Spring Boot over the HTTP stack, backed by relational databases and ANSI-compliant SQL. Frontend in React, Angular, and Next.js with HTML, CSS, and JSON. Deployed on Azure and AWS. Applies SOLID principles, object-oriented design patterns, and Hexagonal\/Clean Architecture, backed by forensic debugging — tracing complex data flows and delivering long-term architectural fixes over quick patches.
+Software Engineer focused on C\#, ASP.NET Core Web API, and microservices, currently re-architecting a legacy .NET stored-procedure monolith into cloud-native microservices on Azure. Led the full-lifecycle Angular 7 to 18 migration for BDO, the largest bank in the Philippines, and owned L3 support for mission-critical banking and enterprise systems at 99\% uptime. Hands-on in .NET 10\/C\#, EF Core, T-SQL, and TypeScript; applies SOLID, design patterns, and Hexagonal\/Clean Architecture, and enforces Clean Architecture through team-wide code reviews. Analytical problem-solver who traces complex data flows through legacy code and delivers long-term architectural fixes over quick patches. As a client-facing technical contact and PRD author, turns technical findings into clear recommendations for business stakeholders.
 
 == Experience
 
@@ -152,7 +152,7 @@ Full Stack Software Engineer with 2 years of experience modernizing legacy syste
 
 #education-entry(
   [
-    #strong[National University], Information Technology -- Manila, Philippines
+    #strong[National University], Bachelor of Science in Information Technology -- Manila, Philippines
 
   ],
   [
@@ -169,17 +169,17 @@ Full Stack Software Engineer with 2 years of experience modernizing legacy syste
 
 == Skills
 
-#strong[Frontend:] `React`, `Angular`, `Next.js`, `React Native`, `Expo`, `HTML`, `CSS`, `JSON`
+#strong[Backend:] `C#`, `.NET 10`, `ASP.NET Core Web API`, `EF Core`, `Microservices`, `REST APIs`, `Spring Boot`, `TypeScript`, `Java`
 
-#strong[Backend:] `Node.js`, `Express.js`, `.NET 10`, `C#`, `Spring Boot`, `TypeScript`, `Java`, `Go`, `REST APIs`, `HTTP`
+#strong[Frontend:] `React`, `Next.js`, `React Native`, `Expo`
 
-#strong[Databases:] `Relational Databases`, `SQL`, `T-SQL`, `SQL Server Management Studio`, `Stored Procedures`, `EF Core`, `Redis`, `NoSQL`, `Neo4j`
+#strong[Databases:] `SQL`, `T-SQL`, `SQL Server Management Studio`, `Redis`, `NoSQL`, `Neo4j`
 
-#strong[Practices:] `SOLID`, `OOP`, `Design Patterns`, `Clean Architecture`, `Hexagonal Architecture`, `SDLC`, `ITSM Change Management`, `Agile`, `Code Review`, `Technical Documentation`
+#strong[Practices:] `SOLID`, `OOP`, `Design Patterns`, `Clean Architecture`, `Hexagonal Architecture`, `SDLC`
 
-#strong[Tools & Platforms:] `Azure`, `AWS`, `Git`, `Jira`, `Confluence`, `Docker`, `Kubernetes`, `Postman`, `Linux`, `Figma`
+#strong[Tools & Platforms:] `Azure`, `Git`, `Jira`, `Confluence`, `Docker`, `Kubernetes`, `Postman`, `Linux`, `Figma`
 
-#strong[AI:] `Prompt Engineering`, `RAG`, `LLMs`, `GenAI`
+#strong[AI:] `Prompt Engineering`, `RAG`, `Context-Driven Development`
 
 == Projects
 
